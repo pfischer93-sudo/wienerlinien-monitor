@@ -20,15 +20,6 @@
         "27"
       ],
       "lastupdate": "2026-12-05T06:15:00.000+0100"
-    },
-    "I20261210-0007": {
-      "fingerprint": "{\"description\": \"Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie D: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Ampelstörung.\", \"lastupdate\": \"2026-12-10T08:26:00.000+0100\", \"lines\": [\"71\"], \"title\": \"1, 2, D, 71: Ampelstörung\"}",
-      "title": "1, 2, D, 71: Ampelstörung",
-      "description": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie D: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Ampelstörung.",
-      "lines": [
-        "71"
-      ],
-      "lastupdate": "2026-12-10T08:26:00.000+0100"
     }
   }
 }
