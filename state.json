@@ -1,4 +1,14 @@
 {
   "version": 5,
-  "messages": {}
+  "messages": {
+    "I20261217-0018": {
+      "fingerprint": "{\"description\": \"Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.\", \"lastupdate\": \"2026-12-17T12:48:00.000+0100\", \"lines\": [\"U3\"], \"title\": \"U3: Betriebsstörung\"}",
+      "title": "U3: Betriebsstörung",
+      "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+      "lines": [
+        "U3"
+      ],
+      "lastupdate": "2026-12-17T12:48:00.000+0100"
+    }
+  }
 }
