@@ -1,32 +1,4 @@
 {
   "version": 5,
-  "messages": {
-    "I20261218-0007": {
-      "fingerprint": "{\"description\": \"Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.\", \"lastupdate\": \"2026-12-18T06:59:00.000+0100\", \"lines\": [\"U3\"], \"title\": \"U3: Verspätungen\"}",
-      "title": "U3: Verspätungen",
-      "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "lines": [
-        "U3"
-      ],
-      "lastupdate": "2026-12-18T06:59:00.000+0100"
-    },
-    "I20261218-0003": {
-      "fingerprint": "{\"description\": \"Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.\", \"lastupdate\": \"2026-12-18T06:04:00.000+0100\", \"lines\": [\"U1\"], \"title\": \"U1: Verspätungen\"}",
-      "title": "U1: Verspätungen",
-      "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "lines": [
-        "U1"
-      ],
-      "lastupdate": "2026-12-18T06:04:00.000+0100"
-    },
-    "I20261218-0005": {
-      "fingerprint": "{\"description\": \"Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.\", \"lastupdate\": \"2026-12-18T06:47:00.000+0100\", \"lines\": [\"26\"], \"title\": \"26: Verspätungen\"}",
-      "title": "26: Verspätungen",
-      "description": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "lines": [
-        "26"
-      ],
-      "lastupdate": "2026-12-18T06:47:00.000+0100"
-    }
-  }
+  "messages": {}
 }
