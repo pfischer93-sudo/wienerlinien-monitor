@@ -1,32 +1,4 @@
 {
   "version": 5,
-  "messages": {
-    "I20261219-0030-F01": {
-      "fingerprint": "{\"description\": \"Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.\", \"lastupdate\": \"2026-12-19T16:36:00.000+0100\", \"lines\": [\"U3\"], \"title\": \"U3: Polizeieinsatz\"}",
-      "title": "U3: Polizeieinsatz",
-      "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "lines": [
-        "U3"
-      ],
-      "lastupdate": "2026-12-19T16:36:00.000+0100"
-    },
-    "I20261219-0031": {
-      "fingerprint": "{\"description\": \"Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.\", \"lastupdate\": \"2026-12-19T16:41:00.000+0100\", \"lines\": [\"U1\"], \"title\": \"U1: Verspätungen\"}",
-      "title": "U1: Verspätungen",
-      "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-      "lines": [
-        "U1"
-      ],
-      "lastupdate": "2026-12-19T16:41:00.000+0100"
-    },
-    "I20261219-0027": {
-      "fingerprint": "{\"description\": \"Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.\", \"lastupdate\": \"2026-12-19T14:59:00.000+0100\", \"lines\": [\"26A\"], \"title\": \"26A: Verspätungen\"}",
-      "title": "26A: Verspätungen",
-      "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-      "lines": [
-        "26A"
-      ],
-      "lastupdate": "2026-12-19T14:59:00.000+0100"
-    }
-  }
+  "messages": {}
 }
