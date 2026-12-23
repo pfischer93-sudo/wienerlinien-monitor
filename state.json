@@ -1,14 +1,32 @@
 {
   "version": 5,
   "messages": {
-    "I20261223-0003-F01": {
-      "fingerprint": "{\"description\": \"Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.\", \"lastupdate\": \"2026-12-23T08:14:00.000+0100\", \"lines\": [\"U3\"], \"title\": \"U3: Rettungseinsatz\"}",
-      "title": "U3: Rettungseinsatz",
-      "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "I20261223-0020-F02": {
+      "fingerprint": "{\"description\": \"Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.\", \"lastupdate\": \"2026-12-23T15:32:00.000+0100\", \"lines\": [\"11\"], \"title\": \"11: Rettungseinsatz\"}",
+      "title": "11: Rettungseinsatz",
+      "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
       "lines": [
-        "U3"
+        "11"
       ],
-      "lastupdate": "2026-12-23T08:14:00.000+0100"
+      "lastupdate": "2026-12-23T15:32:00.000+0100"
+    },
+    "I20261223-0022": {
+      "fingerprint": "{\"description\": \"Linie 25: Fahrtbehinderung in Richtung Floridsdorf S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Oberdorfstraße.\", \"lastupdate\": \"2026-12-23T15:58:00.000+0100\", \"lines\": [\"25\"], \"title\": \"25: Polizeieinsatz\"}",
+      "title": "25: Polizeieinsatz",
+      "description": "Linie 25: Fahrtbehinderung in Richtung Floridsdorf S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Oberdorfstraße.",
+      "lines": [
+        "25"
+      ],
+      "lastupdate": "2026-12-23T15:58:00.000+0100"
+    },
+    "I20261223-0012-F01": {
+      "fingerprint": "{\"description\": \"Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.\", \"lastupdate\": \"2026-12-23T13:07:00.000+0100\", \"lines\": [\"U1\"], \"title\": \"U1: Polizeieinsatz\"}",
+      "title": "U1: Polizeieinsatz",
+      "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "lines": [
+        "U1"
+      ],
+      "lastupdate": "2026-12-23T13:07:00.000+0100"
     }
   }
 }
