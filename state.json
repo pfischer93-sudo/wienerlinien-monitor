@@ -1,14 +1,4 @@
 {
   "version": 5,
-  "messages": {
-    "I20261227-0002": {
-      "fingerprint": "{\"description\": \"Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Vandalismus.\", \"lastupdate\": \"2026-12-27T02:45:00.000+0100\", \"lines\": [\"U1\"], \"title\": \"U1: Fahrzeugausfall wegen Vandalismus\"}",
-      "title": "U1: Fahrzeugausfall wegen Vandalismus",
-      "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Vandalismus.",
-      "lines": [
-        "U1"
-      ],
-      "lastupdate": "2026-12-27T02:45:00.000+0100"
-    }
-  }
+  "messages": {}
 }
