@@ -1,15 +1,4 @@
 {
   "version": 5,
-  "messages": {
-    "I20261227-0024": {
-      "fingerprint": "{\"description\": \"Linie 11: Betrieb nur zwischen Otto-Probst-Platz und Zentralfriedhof, 3. Tor. Linie 71: Betrieb nur zwischen Schottenring U und Zentralfriedhof, 3. Tor. Ersatz: Linien 71A, 73A und 73B. Voraussichtliche Dauer: 18:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Zentralfriedhof 3.Tor.\", \"lastupdate\": \"2026-12-27T17:24:00.000+0100\", \"lines\": [\"11\", \"71\"], \"title\": \"11, 71: Schadhaftes Fahrzeug\"}",
-      "title": "11, 71: Schadhaftes Fahrzeug",
-      "description": "Linie 11: Betrieb nur zwischen Otto-Probst-Platz und Zentralfriedhof, 3. Tor. Linie 71: Betrieb nur zwischen Schottenring U und Zentralfriedhof, 3. Tor. Ersatz: Linien 71A, 73A und 73B. Voraussichtliche Dauer: 18:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Zentralfriedhof 3.Tor.",
-      "lines": [
-        "11",
-        "71"
-      ],
-      "lastupdate": "2026-12-27T17:24:00.000+0100"
-    }
-  }
+  "messages": {}
 }
