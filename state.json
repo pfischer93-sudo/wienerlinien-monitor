@@ -1,23 +1,4 @@
 {
   "version": 5,
-  "messages": {
-    "I20261230-0019": {
-      "fingerprint": "{\"description\": \"Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.\", \"lastupdate\": \"2026-12-30T17:47:00.000+0100\", \"lines\": [\"25\"], \"title\": \"25: Schadhaftes Fahrzeug\"}",
-      "title": "25: Schadhaftes Fahrzeug",
-      "description": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "lines": [
-        "25"
-      ],
-      "lastupdate": "2026-12-30T17:47:00.000+0100"
-    },
-    "I20261230-0022": {
-      "fingerprint": "{\"description\": \"Die Linie U3 fährt derzeit nicht zwischen Schlachthausgasse und Erdberg. Ersatz: Linien 71, 74A. Voraussichtliche Dauer: 18:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Erdberg.\", \"lastupdate\": \"2026-12-30T18:34:00.000+0100\", \"lines\": [\"U3\"], \"title\": \"U3: Polizeieinsatz\"}",
-      "title": "U3: Polizeieinsatz",
-      "description": "Die Linie U3 fährt derzeit nicht zwischen Schlachthausgasse und Erdberg. Ersatz: Linien 71, 74A. Voraussichtliche Dauer: 18:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Erdberg.",
-      "lines": [
-        "U3"
-      ],
-      "lastupdate": "2026-12-30T18:34:00.000+0100"
-    }
-  }
+  "messages": {}
 }
