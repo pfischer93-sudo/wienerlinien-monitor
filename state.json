@@ -1,23 +1,14 @@
 {
   "version": 5,
   "messages": {
-    "I20261231-0010": {
-      "fingerprint": "{\"description\": \"Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.\", \"lastupdate\": \"2026-12-31T11:38:00.000+0100\", \"lines\": [\"U3\"], \"title\": \"U3: Rettungseinsatz\"}",
-      "title": "U3: Rettungseinsatz",
-      "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-      "lines": [
-        "U3"
-      ],
-      "lastupdate": "2026-12-31T11:38:00.000+0100"
-    },
-    "I20261231-0005": {
-      "fingerprint": "{\"description\": \"Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Derzeit ist ein Betrieb der Linie 1A nicht möglich. Derzeit ist ein Betrieb der Linie 2A nicht möglich. Derzeit ist ein Betrieb der Linie 3A nicht möglich. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 13:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.\", \"lastupdate\": \"2026-12-31T11:59:00.000+0100\", \"lines\": [\"71\"], \"title\": \"1, D, 71, 1A, 2A, 3A: Veranstaltung\"}",
-      "title": "1, D, 71, 1A, 2A, 3A: Veranstaltung",
-      "description": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Derzeit ist ein Betrieb der Linie 1A nicht möglich. Derzeit ist ein Betrieb der Linie 2A nicht möglich. Derzeit ist ein Betrieb der Linie 3A nicht möglich. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 13:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
+    "I20261231-0025": {
+      "fingerprint": "{\"description\": \"Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 02:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.\", \"lastupdate\": \"2026-12-31T19:30:00.000+0100\", \"lines\": [\"71\"], \"title\": \"1, 2, D, 71: Veranstaltung\"}",
+      "title": "1, 2, D, 71: Veranstaltung",
+      "description": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 02:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
       "lines": [
         "71"
       ],
-      "lastupdate": "2026-12-31T11:59:00.000+0100"
+      "lastupdate": "2026-12-31T19:30:00.000+0100"
     }
   }
 }
