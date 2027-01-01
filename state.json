@@ -1,42 +1,14 @@
 {
   "version": 5,
   "messages": {
-    "I20261231-0025": {
-      "fingerprint": "{\"description\": \"Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 02:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.\", \"lastupdate\": \"2026-12-31T19:30:00.000+0100\", \"lines\": [\"71\"], \"title\": \"1, 2, D, 71: Veranstaltung\"}",
-      "title": "1, 2, D, 71: Veranstaltung",
-      "description": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 02:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
+    "I20270101-0015-F02": {
+      "fingerprint": "{\"description\": \"Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.\", \"lastupdate\": \"2027-01-01T07:01:00.000+0100\", \"lines\": [\"71\"], \"title\": \"71: Fremder Verkehrsunfall\"}",
+      "title": "71: Fremder Verkehrsunfall",
+      "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
       "lines": [
         "71"
       ],
-      "lastupdate": "2026-12-31T19:30:00.000+0100"
-    },
-    "I20261231-0029": {
-      "fingerprint": "{\"description\": \"Die Linie U1 kann derzeit die Station Stephansplatz nicht einhalten. Die Linie U3 kann derzeit die Station Stephansplatz nicht einhalten. Voraussichtliche Dauer: Nicht absehbar. Grund: Veranstaltung im Bereich Stephansplatz.\", \"lastupdate\": \"2026-12-31T20:59:00.000+0100\", \"lines\": [\"U1\", \"U3\"], \"title\": \"U1, U3: Veranstaltung\"}",
-      "title": "U1, U3: Veranstaltung",
-      "description": "Die Linie U1 kann derzeit die Station Stephansplatz nicht einhalten. Die Linie U3 kann derzeit die Station Stephansplatz nicht einhalten. Voraussichtliche Dauer: Nicht absehbar. Grund: Veranstaltung im Bereich Stephansplatz.",
-      "lines": [
-        "U1",
-        "U3"
-      ],
-      "lastupdate": "2026-12-31T20:59:00.000+0100"
-    },
-    "I20270101-0001": {
-      "fingerprint": "{\"description\": \"Die Linie U1 fährt derzeit zwischen den Stationen Rennbahnweg und Aderklaaer Straße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.\", \"lastupdate\": \"2027-01-01T00:35:00.000+0100\", \"lines\": [\"U1\"], \"title\": \"U1: Schadhaftes Fahrzeug\"}",
-      "title": "U1: Schadhaftes Fahrzeug",
-      "description": "Die Linie U1 fährt derzeit zwischen den Stationen Rennbahnweg und Aderklaaer Straße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.",
-      "lines": [
-        "U1"
-      ],
-      "lastupdate": "2027-01-01T00:35:00.000+0100"
-    },
-    "I20270101-0002-F01": {
-      "fingerprint": "{\"description\": \"Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.\", \"lastupdate\": \"2027-01-01T00:50:00.000+0100\", \"lines\": [\"27\"], \"title\": \"27: Rettungseinsatz\"}",
-      "title": "27: Rettungseinsatz",
-      "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "lines": [
-        "27"
-      ],
-      "lastupdate": "2027-01-01T00:50:00.000+0100"
+      "lastupdate": "2027-01-01T07:01:00.000+0100"
     }
   }
 }
