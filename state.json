@@ -1,14 +1,4 @@
 {
   "version": 5,
-  "messages": {
-    "I20270101-0015-F02": {
-      "fingerprint": "{\"description\": \"Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.\", \"lastupdate\": \"2027-01-01T07:01:00.000+0100\", \"lines\": [\"71\"], \"title\": \"71: Fremder Verkehrsunfall\"}",
-      "title": "71: Fremder Verkehrsunfall",
-      "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "lines": [
-        "71"
-      ],
-      "lastupdate": "2027-01-01T07:01:00.000+0100"
-    }
-  }
+  "messages": {}
 }
