@@ -1,14 +1,4 @@
 {
   "version": 5,
-  "messages": {
-    "I20270102-0008": {
-      "fingerprint": "{\"description\": \"Linie 16A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.\", \"lastupdate\": \"2027-01-02T09:13:00.000+0100\", \"lines\": [\"16A\"], \"title\": \"16A: Rettungseinsatz\"}",
-      "title": "16A: Rettungseinsatz",
-      "description": "Linie 16A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-      "lines": [
-        "16A"
-      ],
-      "lastupdate": "2027-01-02T09:13:00.000+0100"
-    }
-  }
+  "messages": {}
 }
